@@ -119,8 +119,17 @@ body {
 .link-card span { color: var(--m3-on-surface-variant); }
 
 /* ── Download ── */
-.download-grid { display: grid; gap: 2.5rem; margin-top: 2.5rem; grid-template-columns: 1.2fr 1fr; align-items: center; }
-@media (max-width: 859px) { .download-grid { grid-template-columns: 1fr; } }
+.platform-grid { display: grid; gap: 1.5rem; margin-top: 2.5rem; grid-template-columns: 1fr 1fr; align-items: start; }
+@media (max-width: 859px) { .platform-grid { grid-template-columns: 1fr; } }
+.platform-card { background: var(--m3-surface-container-lowest); border: 1px solid var(--m3-outline-variant); border-radius: var(--m3-corner-2xl); padding: 2rem; }
+.platform-card > h3 { font-size: 1.4rem; font-weight: 700; color: var(--m3-primary); }
+.platform-sub { color: var(--m3-on-surface-variant); margin-top: .25rem; }
+.platform-card .qr-card { margin: 1.5rem auto; box-shadow: none; border: 1px solid var(--m3-outline-variant); }
+.platform-card .qr-card img { width: 180px; height: 180px; }
+.platform-card .download-steps { margin: 0 0 1.5rem; }
+.platform-card .btn { width: 100%; }
+.ios-offline { margin: 1.5rem 0; padding: 1.25rem; border-radius: var(--m3-corner-lg); background: var(--m3-surface-container-high); text-align: center; }
+.ios-offline .download-steps { text-align: left; margin-top: 1rem; }
 .download-steps { display: grid; gap: .9rem; margin: 0 0 2rem; padding: 0; list-style: none; counter-reset: dl; }
 .download-steps li { position: relative; padding-left: 3rem; color: var(--m3-on-surface-variant); font-size: 1.05rem; }
 .download-steps li::before {
