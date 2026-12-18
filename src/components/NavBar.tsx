@@ -22,9 +22,9 @@ export function NavBar() {
   return (
     <header className="nav">
       <div className="container nav-inner">
-        <a href="#top" className="brand" aria-label="Nourish home">
+        <a href="#top" className="brand" aria-label="Nourish Health home">
           <img src="/favicon.svg" width="32" height="32" alt="" />
-          Nourish
+          Nourish Health
         </a>
         <nav className="nav-links" aria-label="Sections">{items}</nav>
         <button type="button" className="menu-btn" aria-label={open ? 'Close menu' : 'Open menu'}
