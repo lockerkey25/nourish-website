@@ -45,3 +45,4 @@ Every release:
 ```
 
 Set `DOCROOT` to publish somewhere else.
+<!-- CI/CD test: Fri Dec 18 13:53:12 UTC 2026 -->
