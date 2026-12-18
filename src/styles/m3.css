@@ -1,0 +1,70 @@
+/* Material You (M3) design tokens, hue 160 (Nourish green), light theme.
+   Structure follows Soar (EurekaHacks); the hue is the only change. */
+:root {
+  --m3-primary: oklch(43% 0.09 160);
+  --m3-on-primary: #fff;
+  --m3-primary-container: oklch(91% 0.075 160);
+  --m3-on-primary-container: oklch(14% 0.06 160);
+  --m3-secondary: oklch(43% 0.04 160);
+  --m3-on-secondary: #fff;
+  --m3-secondary-container: oklch(92% 0.035 160);
+  --m3-on-secondary-container: oklch(14% 0.03 160);
+  --m3-tertiary: oklch(43% 0.09 230);
+  --m3-on-tertiary: #fff;
+  --m3-tertiary-container: oklch(91% 0.06 230);
+  --m3-on-tertiary-container: oklch(14% 0.05 230);
+  --m3-error: oklch(43% 0.144 25);
+  --m3-on-error: #fff;
+  --m3-error-container: oklch(91% 0.06 25);
+  --m3-on-error-container: oklch(14% 0.08 25);
+  --m3-warn: oklch(45% 0.1 80);
+  --m3-warn-container: oklch(94% 0.08 90);
+
+  --m3-surface: oklch(97.5% 0.008 160);
+  --m3-on-surface: oklch(14% 0.015 160);
+  --m3-surface-container-lowest: #fff;
+  --m3-surface-container-low: oklch(96% 0.012 160);
+  --m3-surface-container: oklch(94% 0.014 160);
+  --m3-surface-container-high: oklch(92% 0.016 160);
+  --m3-on-surface-variant: oklch(34% 0.02 160);
+  --m3-outline: oklch(55% 0.02 160);
+  --m3-outline-variant: oklch(85% 0.02 160);
+  --m3-inverse-surface: oklch(24% 0.02 160);
+  --m3-inverse-on-surface: oklch(95% 0.01 160);
+  --m3-shadow: rgba(0, 0, 0, 0.12);
+
+  --m3-corner-xs: 4px;
+  --m3-corner-sm: 8px;
+  --m3-corner-md: 12px;
+  --m3-corner-lg: 16px;
+  --m3-corner-xl: 28px;
+  --m3-corner-2xl: 36px;
+  --m3-corner-full: 9999px;
+
+  --m3-easing: cubic-bezier(0.2, 0, 0, 1);
+  --m3-easing-emph: cubic-bezier(0.3, 0, 0, 1);
+}
+
+@keyframes m3-blob1 {
+  0%, 100% { border-radius: 60% 40% 55% 45% / 50% 60% 40% 50%; }
+  50% { border-radius: 40% 60% 45% 55% / 60% 40% 60% 40%; transform: rotate(8deg) scale(1.04); }
+}
+@keyframes m3-blob2 {
+  0%, 100% { border-radius: 45% 55% 40% 60% / 55% 45% 60% 40%; }
+  50% { border-radius: 55% 45% 60% 40% / 45% 60% 40% 55%; transform: rotate(-6deg) scale(1.05); }
+}
+@keyframes m3-blob3 {
+  0%, 100% { border-radius: 50% 50% 60% 40% / 40% 60% 50% 50%; }
+  50% { border-radius: 60% 40% 40% 60% / 55% 45% 55% 45%; transform: rotate(5deg) scale(1.06); }
+}
+@keyframes m3-fade-in {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .blob { animation: none !important; }
+  .feature-card { transition: none !important; }
+  .feature-card:hover { transform: none !important; }
+  .hero-copy { animation: none !important; }
+}
