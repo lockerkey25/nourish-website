@@ -22,8 +22,6 @@ body {
 }
 .nav-links a:hover { background: var(--m3-surface-container-high); }
 .nav-links a.active { background: var(--m3-secondary-container); color: var(--m3-on-secondary-container); }
-.nav-actions { display: flex; align-items: center; gap: .5rem; }
-.btn-sm { padding: .55rem 1.1rem; font-size: .9rem; }
 .menu-btn {
   display: none; width: 44px; height: 44px; border: 0; border-radius: var(--m3-corner-full);
   background: var(--m3-surface-container-high); color: var(--m3-on-surface);
@@ -39,7 +37,6 @@ body {
 .menu-panel a.active { background: var(--m3-secondary-container); }
 @media (max-width: 719px) {
   .nav-links { display: none; }
-  .nav-actions { display: none; }
   .menu-btn { display: inline-flex; }
   .menu-panel.open { display: flex; }
 }
