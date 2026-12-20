@@ -43,7 +43,7 @@ export function Download() {
   return (
     <Section
       id="download"
-      title="Get the app"
+      title="Try the app"
       lead="Install Nourish on Android directly, or try it on iPhone through Expo Go."
     >
       <div className="platform-grid">
@@ -65,7 +65,7 @@ export function Download() {
 
         {/* ── iOS (Expo Go demo) ── */}
         <div className="platform-card">
-          <h3>iPhone &mdash; demo</h3>
+          <h3>iPhone demo</h3>
           <p className="platform-sub">Runs inside Expo Go (temporary demo).</p>
 
           {tunnel.status === 'ready' && (
@@ -93,8 +93,8 @@ export function Download() {
           )}
 
           <p className="download-note">
-            iOS can&rsquo;t install an app from a direct download &mdash; Apple only allows
-            TestFlight or the App Store. This demo uses Expo Go instead.
+            iOS can&rsquo;t install an app from a direct download. Apple only allows
+            TestFlight or the App Store, so this demo uses Expo Go instead.
           </p>
         </div>
       </div>

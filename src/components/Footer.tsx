@@ -4,7 +4,7 @@ export function Footer() {
   return (
     <footer className="footer">
       <div className="container footer-inner">
-        <p>Nourish · yiyi-cloud.duckdns.org</p>
+        <p>Nourish · nourishhealth.duckdns.org</p>
         <p>
           {links.map((l, i) => (
             <span key={l.id}>

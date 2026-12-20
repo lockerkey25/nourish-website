@@ -4,7 +4,7 @@ import { Problem } from './components/Problem'
 import { HowItWorks } from './components/HowItWorks'
 import { Features } from './components/Features'
 import { Download } from './components/Download'
-import { Safety } from './components/Safety'
+import { Demo } from './components/Demo'
 import { Architecture } from './components/Architecture'
 import { Links } from './components/Links'
 import { Footer } from './components/Footer'
@@ -17,9 +17,9 @@ export default function App() {
         <Hero />
         <Problem />
         <HowItWorks />
+        <Demo />
         <Features />
         <Download />
-        <Safety />
         <Architecture />
         <Links />
       </main>
