@@ -6,12 +6,9 @@ import { links } from '../content/links'
 const appUrl = links.find((l) => l.id === 'app')!.url
 
 export const navItems = [
+  { id: 'download', label: 'Try the app' },
+  { id: 'links', label: 'Source code' },
   { id: 'how-it-works', label: 'How it works' },
-  { id: 'demo', label: 'Demo' },
-  { id: 'features', label: 'Features' },
-  { id: 'download', label: 'Download' },
-  { id: 'architecture', label: 'Architecture' },
-  { id: 'links', label: 'Links' },
 ] as const
 
 export function NavBar() {

@@ -24,6 +24,18 @@ export function Hero() {
         </div>
         <div className="phone-wrap"><PhoneMock /></div>
       </div>
+      <div className="container hero-demo">
+        <h2 className="hero-demo-title">Watch the demo</h2>
+        <div className="video-wrap">
+          <iframe
+            src="https://www.youtube.com/embed/92PMXEmrjag"
+            title="Nourish demo video"
+            loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowFullScreen
+          />
+        </div>
+      </div>
     </section>
   )
 }

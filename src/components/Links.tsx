@@ -3,7 +3,7 @@ import { links } from '../content/links'
 
 export function Links() {
   return (
-    <Section id="links" title="Source code" alt lead="All repositories on GitHub.">
+    <Section id="links" title="Source code" alt>
       <ul className="links-grid">
         {links.map((l) => (
           <li key={l.id}>
